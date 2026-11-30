@@ -31,7 +31,7 @@ export default defineConfig({
           'Bridge is in Poblacion, Daanbantayan, Cebu; matched "Bogo" only via the Bogo-Curva-Medellin-Daanbantayan-Maya Rd name.',
       },
 
-      // Enacted Budgets (2020–2026): Daanbantayan, Cebu (matched via highway name)
+      // Enacted Budgets (2020–2026): Daanbantayan & Medellin, Cebu (matched via highway name)
       {
         key: 'gaa:18-001|construction of drainage outfall at bogo  curva  medellin  daanbantayan  maya road barangay agujo daanbantayan cebu',
         reason:
@@ -41,6 +41,21 @@ export default defineConfig({
         key: 'gaa:18-001|pob daan bantayan br b00011cb along bogocurvamedellindaanbantayanmaya rd',
         reason:
           'Bridge is in Poblacion, Daanbantayan, Cebu; matched "Bogo" only via the Bogo-Curva-Medellin-Daanbantayan-Maya Rd name.',
+      },
+      {
+        key: 'gaa:18-001|magsa  ubay br  b00474cb  along bogo  curva  medellin  daanbantayan  maya rd',
+        reason:
+          'Bridge is in Daanbantayan, Cebu; matched "Bogo" only via the Bogo-Curva-Medellin-Daanbantayan-Maya Rd name.',
+      },
+      {
+        key: 'gaa:18-001|dayhagon br b00631cb along bogocurvamedellindaanbantayanmaya rd',
+        reason:
+          'Bridge is in Medellin, Cebu; matched "Bogo" only via the Bogo-Curva-Medellin-Daanbantayan-Maya Rd name.',
+      },
+      {
+        key: 'gaa:18-001|bangon br b00010cb along bogocurvamedellindaanbantayanmaya rd',
+        reason:
+          'Bridge is in Medellin, Cebu; matched "Bogo" only via the Bogo-Curva-Medellin-Daanbantayan-Maya Rd name.',
       },
 
       // Enacted Budgets (2020–2026): Barangay Bogo, Argao, Cebu
