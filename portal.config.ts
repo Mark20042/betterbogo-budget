@@ -9,9 +9,11 @@ export default defineConfig({
   kind: 'city',
   name: 'Bogo City Budget Transparency Portal',
   shortName: 'Bogo City',
+  logo: '/brand/bogo-seal.webp',
+  siteUrl: 'https://betterbogo-budget.vercel.app',
   operator: {
     name: 'BetterBogo',
-    url: 'https://github.com/seven-err/betterbogo',
+    url: 'https://betterbogo.vercel.app',
   },
   scope: {
     offices: [],

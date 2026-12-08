@@ -19,10 +19,10 @@
   --ink-3: #5b6373;
   --ink-mute: #8a92a1;
 
-  /* Accents */
-  --accent: #0b4fd9;        /* BetterGov blue */
-  --accent-deep: #0a44bd;
-  --accent-soft: #e8efff;
+  /* Accents — aligned with BetterBogo "Bogo Forest" palette */
+  --accent: #3a5a40;        /* Hunter Green (7.6:1 on white) */
+  --accent-deep: #344e41;   /* Brunswick Green */
+  --accent-soft: #eef2e9;   /* Soft Sage wash */
   --positive: #3a6b3a;
   --negative: #b8341f;
   --neutral: #8a7c5a;
